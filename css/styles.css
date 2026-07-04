@@ -1,0 +1,49 @@
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   text-align: center;
+}
+.tooltip {
+   border-bottom: 1px dotted;
+   display: inline-block;
+   cursor: pointer;
+   position: relative;
+}
+/* EJERCICIO */
+/*
+1. Genere los styles para el texto del tooltip.
+Recuerda la visivilidad, el position absolute, y el z-index.
+*/
+.tooltiptext {
+   visibility: hidden;
+   width: 150px;
+   background-color: black;
+   color: white;
+   text-align: center;
+   border-radius: 6px;
+   padding: 8px;
+   position: absolute;
+   z-index: 1;
+   bottom: 125%;
+   left: 50%;
+   margin-left: -75px;
+}
+/*
+2. Crea el style para el comportamiento del hover
+*/
+.tooltip:hover .tooltiptext {
+   visibility: visible;
+}
+/*
+3. Crea una flecha para el tooltip.
+Recuerda utilizar content vacio, borde solido, y que el ancho del borde y el marging deben de medir lo mismo.
+*/
+.tooltiptext::after {
+   content: "";
+   position: absolute;
+   top: 100%;
+   left: 50%;
+   margin-left: -5px;
+   border-width: 5px;
+   border-style: solid;
+   border-color: black transparent transparent transparent;
+}
